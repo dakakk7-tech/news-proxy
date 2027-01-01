@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/tg/:path*", "destination": "https://api.telegram.org/:path*" },
+    { "source": "/web/s/:name", "destination": "https://t.me/s/:name" }
+  ]
+}
